@@ -1,4 +1,3 @@
-
 # HarvestIQ - Design Document
 
 ## Project Overview
@@ -41,9 +40,6 @@ storing potatoes was profitable.
 - Duplicate records
 - Invalid dates
 - Invalid quantities and prices
-
-## Client Approval
-Status: Pending
 
 ## Open Points
 - Verify all 12 monthly ledger files and their formats.
