@@ -26,3 +26,20 @@ Project Coordinator: Ishika Saxena
 - Verify column names and formats.
 - Read Rule 4 before weight-loss calculations.
 - Record assumptions in the decision log.
+## Open Points
+- Verify all 12 ledger files and column formats.
+- Verify Rule 4 before weight-loss calculations.
+- Confirm the exact 12-month date range for Agra mandi data.
+- Identify and flag unclear ledger entries.
+
+## Working Assumptions
+- Quantities are measured in bags.
+- Storage cost is Rs 28 per bag per month.
+- Agra mandi prices are used as the market benchmark.
+- Gulla uses maximum, Medium uses modal, and Kirri uses minimum prices.
+- Additional expenses are taken only from the ledger.
+
+## Design Review Status
+- Status: Pending client approval.
+- Reviewer: Rakesh Agarwal.
+- Updated design document to be resubmitted for review.
