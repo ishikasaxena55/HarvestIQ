@@ -44,3 +44,21 @@ storing potatoes was profitable.
 
 ## Client Approval
 Status: Pending
+
+## Open Points
+- Verify all 12 monthly ledger files and their formats.
+- Confirm the exact date range for Agra mandi data.
+- Verify Rule 4 before implementing weight-loss calculations.
+- Identify and flag unclear ledger entries.
+
+## Working Assumptions
+- Ledger quantities will be interpreted in bags.
+- Storage costs will follow the confirmed monthly rate.
+- Only ledger-recorded additional expenses will be included.
+- Unclear values will be preserved and flagged for review.
+- Assumptions will be revised if source data contradicts them.
+
+## Client Approval
+Status: Pending client review.
+Reviewer: Rakesh Agarwal.
+Updated design document to be resubmitted for approval.
